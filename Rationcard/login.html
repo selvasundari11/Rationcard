@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ration Card Services Portal</title>
+  <!-- link external CSS file -->
+  <link rel="stylesheet" href="css/styles.css" />
+<style>
+    /* Main background for the login page */
+.login-page-wrapper {
+    background-color: #eef2f7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  
+  .login-container {
+    width: 100%;
+    max-width: 550px; /* Matched to the width in screenshot */
+    text-align: center;
+  }
+  
+  .login-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 40px;
+  }
+  
+  /* Form Styles */
+  .login-form-card {
+    text-align: left;
+  }
+  
+  .input-group {
+    margin-bottom: 24px;
+  }
+  
+  .input-group label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 12px;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background-color: #f9fafb; /* Light tint for input field */
+    font-size: 14px;
+    color: #111827;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  
+  .input-group input::placeholder {
+    color: #9ca3af;
+  }
+  
+  .input-group input:focus {
+    border-color: #3b3f92;
+  }
+  
+  /* Links and Actions */
+  .forgot-link-container {
+    text-align: right;
+    margin-top: -12px;
+    margin-bottom: 30px;
+  }
+  
+  .forgot-password {
+    color: #3b3f92;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+  }
+  
+  .login-submit-btn {
+    width: 60%; /* Width matches the button in the screenshot */
+    display: block;
+    margin: 0 auto;
+    padding: 14px;
+    background-color: #3b3f92;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .login-submit-btn:hover {
+    background-color: #2c306f;
+  }
+  
+  .register-footer {
+    text-align: center;
+    margin-top: 30px;
+  }
+  
+  .register-link {
+    color: #3b3f92;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+  }
+</style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <div class="nav-logo-icon"></div>
+        <span>G E-Portal</span>
+      </div>
+
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+      </nav>
+
+
+    </div>
+  </header>
+<div class="login-page-wrapper">
+    <div class="login-container">
+      <h1 class="login-title">Citizen Login</h1>
+  
+      <div class="login-form-card">
+        <div class="input-group">
+          <label for="mobile">Mobile Number/User ID</label>
+          <input type="text" id="mobile" placeholder="Enter your mobile number or user ID">
+        </div>
+  
+        <div class="input-group">
+          <label for="password">Password/OTP</label>
+          <input type="password" id="password" placeholder="Enter your password or OTP">
+        </div>
+  
+        <div class="forgot-link-container">
+          <a href="#" class="forgot-password">Forgot password?</a>
+        </div>
+  
+        <button type="submit" class="login-submit-btn" >Login</button>
+  
+        <div class="register-footer">
+          <a href="#" class="register-link">New user? Register</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+<footer class="site-footer">
+      <div class="container footer-top">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2024 Ration Card Services. All rights reserved.</p>
+      </div>
+    </footer>
+    
+    
+    </body>
+    </html>

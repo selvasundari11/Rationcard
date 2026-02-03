@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ration Card Services Portal</title>
+  <!-- link external CSS file -->
+  <link rel="stylesheet" href="css/styles.css" />
+<style>
+    .help-page-container {
+        background-color: #eef2f7; /* Matching the light background from your images */
+        padding: 4rem 2rem;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      
+      .help-content {
+        max-width: 900px;
+        width: 100%;
+      }
+      
+      .page-title {
+        font-size: 2rem;
+        font-weight: 800;
+        color: #111827;
+        margin-bottom: 0.5rem;
+      }
+      
+      .page-subtitle {
+        font-size: 1.1rem;
+        color: #6b7280;
+        margin-bottom: 3rem;
+      }
+      
+      h3 {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #111827;
+        margin-bottom: 1.5rem;
+      }
+      
+      /* FAQ Accordion Style */
+      .faq-section {
+        margin-bottom: 3rem;
+      }
+      
+      .faq-item {
+        background: #ffffff;
+        padding: 1.25rem 1.5rem;
+        border-radius: 8px;
+        margin-bottom: 0.75rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 500;
+        color: #374151;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        cursor: pointer;
+      }
+      
+      .chevron {
+        color: #9ca3af;
+        font-size: 1.2rem;
+      }
+      
+      /* Contact Info Section */
+      .contact-card {
+        background: #ffffff;
+        border-radius: 8px;
+        padding: 1rem 0;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+      }
+      
+      .contact-row {
+        display: flex;
+        align-items: center;
+        padding: 1.5rem;
+        border-bottom: 1px solid #f3f4f6;
+      }
+      
+      .contact-row:last-child {
+        border-bottom: none;
+      }
+      
+      .icon-box {
+        width: 40px;
+        height: 40px;
+        background: #f3f4f6;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1.5rem;
+        font-size: 1.2rem;
+      }
+      
+      .contact-text {
+        flex-grow: 1;
+      }
+      
+      .contact-text strong {
+        display: block;
+        font-size: 1rem;
+        color: #111827;
+      }
+      
+      .contact-text p {
+        font-size: 0.85rem;
+        color: #6b7280;
+        margin-top: 2px;
+      }
+      
+      .contact-value {
+        font-size: 0.95rem;
+        color: #374151;
+        font-weight: 500;
+        text-align: right;
+        max-width: 300px;
+      }
+      
+      /* Mobile Responsive */
+      @media (max-width: 600px) {
+        .contact-row {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .contact-value {
+          text-align: left;
+          margin-top: 1rem;
+          padding-left: 3.5rem;
+        }
+      }
+</style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <div class="nav-logo-icon"></div>
+        <span>G E-Portal</span>
+      </div>
+
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+      </nav>
+
+
+    </div>
+  </header>
+<div class="help-page-container">
+    <section class="help-content">
+      <h1 class="page-title">Help & Contact</h1>
+      <p class="page-subtitle">Find answers to common questions or get in touch with our support team.</p>
+  
+      <div class="faq-section">
+        <h3>Frequently Asked Questions</h3>
+        
+        <div class="faq-item">
+          <span>How do I apply for a ration card?</span>
+          <span class="chevron">⌄</span>
+        </div>
+  
+        <div class="faq-item">
+          <span>What documents are required for application?</span>
+          <span class="chevron">⌄</span>
+        </div>
+  
+        <div class="faq-item">
+          <span>How can I track my application status?</span>
+          <span class="chevron">⌄</span>
+        </div>
+      </div>
+  
+      <div class="contact-info-section">
+        <h3>Contact Information</h3>
+        
+        <div class="contact-card">
+          <div class="contact-row">
+            <div class="icon-box">📞</div>
+            <div class="contact-text">
+              <strong>Helpline Number</strong>
+              <p>Available Monday to Friday, 9 AM to 6 PM</p>
+            </div>
+            <div class="contact-value">+91-123-456-7890</div>
+          </div>
+  
+          <div class="contact-row">
+            <div class="icon-box">✉️</div>
+            <div class="contact-text">
+              <strong>Email Support</strong>
+              <p>Response within 2 business days</p>
+            </div>
+            <div class="contact-value">support@rationcard.gov.in</div>
+          </div>
+  
+          <div class="contact-row">
+            <div class="icon-box">📍</div>
+            <div class="contact-text">
+              <strong>Office Address</strong>
+              <p>Visit during office hours</p>
+            </div>
+            <div class="contact-value">Ration Card Department, Government Building, New Delhi, India</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <!-- Footer -->
+<footer class="site-footer">
+      <div class="container footer-top">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2024 Ration Card Services. All rights reserved.</p>
+      </div>
+    </footer>
+    
+    
+    </body>
+    </html>
